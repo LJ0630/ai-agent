@@ -1,0 +1,8 @@
+flask>=3.0.0
+requests>=2.31.0
+edge-tts>=7.2.7
+python-dotenv>=1.0.0
+langchain==1.2.15
+langchain-ollama>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
